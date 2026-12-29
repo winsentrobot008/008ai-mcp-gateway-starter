@@ -1,0 +1,30 @@
+{
+  "name": "@your-scope/app-mcp-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter MCP server shell with a static bearer token and mock tools",
+  "type": "module",
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js"
+  },
+  "bin": {
+    "app-mcp-starter": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.0.0"
+  },
+  "license": "UNLICENSED"
+}
